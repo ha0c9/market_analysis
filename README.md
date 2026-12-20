@@ -51,3 +51,7 @@ python -m unittest discover -s tests -v
 - [ ] 第 5 期：质量与成本打磨
 
 计划全文：[docs/feasibility-and-plan.md](docs/feasibility-and-plan.md)
+
+## 许可证
+
+本仓库的程序代码以 [MITNC-1.0](LICENSE) 许可，SPDX 标识为 `LicenseRef-MITNC-1.0`。报告里转载的新闻和行情仍归原发布方，见 [NOTICE](NOTICE)。

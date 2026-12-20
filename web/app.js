@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 ha0c9
+
 const CALIBRATION = {
   confirming: "价讯共振",
   pricedIn: "或已计价",

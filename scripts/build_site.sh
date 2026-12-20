@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: LicenseRef-MITNC-1.0
+# Copyright (c) 2026 ha0c9
+
 set -euo pipefail
 root="$(cd "$(dirname "$0")/.." && pwd)"
 site="${root}/_site"

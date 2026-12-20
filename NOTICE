@@ -1,0 +1,8 @@
+Third-party material in this repository
+=====================================
+
+The MITNC-1.0 license in LICENSE covers the original application code.
+
+News headlines, quotes, and other material fetched from public sources
+and stored under docs/reports/ and reports/ keep the rights of their
+original publishers. This license does not relicense that material.
